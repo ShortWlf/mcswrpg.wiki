@@ -9,6 +9,7 @@ This page provides an overview of the custom mods that are integral to the Minec
 * **[SWRPGINFO](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-INFO-Mod):** Displaying dynamic information above living entities (mobs and players).
 * **[SWRPGLOOTTEXT](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Loot-Text-Mod):** Names of dropped items based on their rarity.
 * **[SWRPGCOMMANDS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands-Mod):** Enhances server administration
+* **[SWRPGLEVELS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-LEVELS-Mod):** Enhances server administration
 
 ---
 
