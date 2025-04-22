@@ -59,4 +59,4 @@ If you have any questions about our datapacks, feel free to ask on our [Discord 
 
 ---
 
-*Last Updated: [Date]*
+*Last Updated: [4/22/25]*
