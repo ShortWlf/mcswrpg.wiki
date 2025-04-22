@@ -35,7 +35,7 @@ To help you understand the different types of customizations, our datapacks are 
 
 This category details datapacks that introduce new or modify existing crafting recipes.
 
-* **[Recipe Nametag](link-to-recipe-pack-1-page):** Craft a name tag!
+* **[Recipe Name Tag](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Custom-Crafting-Recipe:-Name-Tag#crafting-recipe-name-tag):** Craft a name tag!
 * **[Recipe Saddle](link-to-recipe-pack-2-page):** Craft a Saddle!
 
 **(For a comprehensive list of all custom recipes, please see the dedicated [Custom Recipes](link-to-your-custom-recipes-page) page.)**
