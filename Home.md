@@ -6,6 +6,9 @@
 
 ## Navigation
 
+[SWRPG Commands](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands)
+
+
 **Explore the core features of the ShortWlfs RPG Framework:**
 
 * **Getting Started:** A beginner's guide covering the basics of joining the server, initial setup, and essential tips for new players.
