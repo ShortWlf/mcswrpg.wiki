@@ -9,7 +9,7 @@ This page provides an overview of the custom mods that are integral to the Minec
 ### Core Mechanics
 
 * **[SWRPGINFO](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-INFO-Mod):** Displaying dynamic information above living entities (mobs and players).
-* **[Mod Name 2](link-to-mod-2-page):** Another concise description highlighting its key features.
+* **[SWRPGLOOTTEXT](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Loot-Text):** Names of dropped items based on their rarity.
 * **[Mod Name 3](link-to-mod-3-page):** ... and so on.
 
 ### Content Expansion
