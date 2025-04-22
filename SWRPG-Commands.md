@@ -60,7 +60,7 @@ To help you find the commands you're looking for, we've organized them into the 
 
 |   Command      |   Description                                                                
 |   :----------- | :--------------------------------------------------------------------------- |
-|   `/trigger tpa add <number showen in tab> or playerlist` |   Requests a teleport to that player.
+|   `/trigger tpa add <num>` |   Requests a teleport to that player use the number showen in tab or playerlist.
 
 ---
 
