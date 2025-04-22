@@ -1,68 +1,67 @@
-# Custom Commands
+#   Custom Commands
 
 This page provides a comprehensive list of all custom commands available on the Minecraft ShortWlfs RPG Framework server. These commands offer unique functionalities and enhance your gameplay experience. Please use them responsibly and according to the server rules.
 
 ---
 
-## Command Categories
+##   Command Categories
 
 To help you find the commands you're looking for, we've organized them into the following categories:
 
 * **General Utility:** Commands for basic actions, information retrieval, and server navigation.
 * **RPG Mechanics:** Commands related to classes, skills, quests, and other RPG features.
-* **Item & Economy:** Commands for managing inventory, trading, and interacting with the server economy.
 * **World Interaction:** Commands for interacting with the environment, claiming land, or teleporting.
 * **Admin & Staff (for informational purposes):** A list of administrative commands (with limited detail) that players might encounter or need to understand.
 
 ---
 
-## Command List
+##   Command List
 
 **(Click on a command name for detailed usage)**
 
-### General Utility
+###   General Utility
 
-| Command        | Description                                                 |
-| -------------- | ----------------------------------------------------------- |
-| `/[command1]`  | Brief explanation of what this command does.              |
-| `/[command2]`  | Another short description of its functionality.           |
-| `/[command3]`  | ... and so on for other general utility commands.         |
+|   Command      |   Description                                                                                                |
+|   :----------- | :--------------------------------------------------------------------------------------------------------- |
+|   `/greet`      |   Displays a simple greeting message from the mod.                                                             |
+|   `/backup`     |   Initiates a manual backup of the world.                                                                     |
+|   `/swrpgstats` |   Displays the player's current skill levels and experience points (XP).                                       |
+|   `/swrrefresh` |   Reloads custom commands from the configuration file. This command is restricted to server operators (ops).   |
 
-### RPG Mechanics
+###   World Interaction
 
-| Command        | Description                                                     |
-| -------------- | --------------------------------------------------------------- |
-| `/[rpgcommand1]` | Explanation of its role in the RPG system.                  |
-| `/[rpgcommand2]` | How it interacts with classes or skills.                     |
-| `/[rpgcommand3]` | ... and more RPG-related commands.                           |
+|   Command             |   Description                                                                                                                                                              |
+|   :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|   `/claimarea`         |   Claims a flat, square area centered on the player's position.                                                                                                                |
+|   `/setclaimname <newName>` |   Sets a name for the player's claimed area.                                                                                                                                   |
+|   `/removeclaim`       |   Removes the player's claim.                                                                                                                                                  |
+|   `/editclaim`         |   Toggles "edit mode" for the player's claim. When edit mode is on, anyone can build/break in the claim. When off, only the owner can.                                           |
+|   `/swclaimuse`        |   Toggles permission for other players to use interactive blocks (chests, doors, etc.) within the claim.                                                                         |
+|   `/extendclaim <extension>` |   Extends the player's claim.                                                                                                                                                  |
 
-### Item & Economy
+###   Admin & Staff (Informational)
 
-| Command        | Description                                                   |
-| -------------- | ------------------------------------------------------------- |
-| `/[itemcmd1]`  | Commands for managing items or inventory.                    |
-| `/[econcmd1]`  | Commands related to server currency or trading.              |
-| `/[itemeconcmd2]`| Commands that bridge item management and the economy.        |
+|   Command                     |   Description (General Purpose)                                                                                                |
+|   :-------------------------- | :----------------------------------------------------------------------------------------------------------------------------- |
+|   `/addclaimplayer <player>`   |   Registers a player, allowing them to use the claim commands.                                                                   |
+|   `/setclaimsize <player> <size>` |   Sets the claim size for a specific player.                                                                                             |
+|   `/refreshclaims`             |   Reloads the claim configuration from disk.                                                                                       |
+|   `/setclaimnameadmin <player> <newName>` |   Sets the claim name for another player.                                                                                             |
+|   `/removeclaimadmin <player>`   |   Removes the claim of another player.                                                                                             |
 
-### World Interaction
+###   RPG Mechanics
 
-| Command        | Description                                                     |
-| -------------- | --------------------------------------------------------------- |
-| `/[worldcmd1]` | Commands for navigating the world or claiming territory.      |
-| `/[worldcmd2]` | How to use it to interact with the environment.              |
-| `/[worldcmd3]` | ... and other world interaction commands.                     |
-
-### Admin & Staff (Informational)
-
-| Command        | Description (General Purpose)                                  |
-| -------------- | --------------------------------------------------------------- |
-| `/[admincmd1]` | General administrative function (e.g., managing players).      |
-| `/[staffcmd1]` | General staff utility (e.g., handling reports).               |
-| `/[adminstaffcmd2]` | Another general administrative or staff function.           |
+|   Command      |   Description                                                                  |
+|   :----------- | :--------------------------------------------------------------------------- |
+|   `/swrpgstats` |   Displays the player's current skill levels and experience points (XP).         |
 
 ---
 
-## Command Usage Details
+**Note:** Commands related to the RPG Mechanics are limited to `/swrpgstats` in the provided text. If you have more RPG-related commands, please provide them, and I will add them to the list.
+
+---
+
+##   Command Usage Details
 
 Clicking on a command name in the lists above will take you to a dedicated page with more detailed information, including:
 
@@ -73,7 +72,7 @@ Clicking on a command name in the lists above will take you to a dedicated page 
 
 ---
 
-## Important Reminders
+##   Important Reminders
 
 * Always use commands as intended and respect the server rules.
 * If you are unsure about the usage of a command, please refer to its detailed page or ask a staff member.
@@ -81,10 +80,10 @@ Clicking on a command name in the lists above will take you to a dedicated page 
 
 ---
 
-## Questions & Support
+##   Questions & Support
 
-If you have any questions about the custom commands, please don't hesitate to ask on our [Discord Server](link-to-your-discord).
+If you have any questions about the custom commands, please don't hesitate to ask on our \[Discord Server](link-to-your-discord).
 
 ---
 
-*Last Updated: [Date]*
+* Last Updated: \[Date]
