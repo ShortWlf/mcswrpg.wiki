@@ -10,7 +10,7 @@
 
 [SWRPG Datapacks](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Datapacks)
 
-
+[SWRPG Mods](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Mods)
 
 
 **Explore the core features of the ShortWlfs RPG Framework:**
