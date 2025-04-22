@@ -52,9 +52,15 @@ To help you find the commands you're looking for, we've organized them into the 
 
 ###   RPG Mechanics
 
-|   Command      |   Description                                                                  |
+|   Command      |   Description                                                                  
+|   :----------- | :--------------------------------------------------------------------------- 
+|   `/swrpgstats` |   Displays the player's current skill levels and experience points (XP).       
+
+###   Other Commands
+
+|   Command      |   Description                                                                
 |   :----------- | :--------------------------------------------------------------------------- |
-|   `/swrpgstats` |   Displays the player's current skill levels and experience points (XP).         |
+|   `/trigger tpa add <number showen in tab> or playerlist` |   Requests a teleport to that player.
 
 ---
 
