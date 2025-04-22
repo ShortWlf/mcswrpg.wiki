@@ -13,12 +13,6 @@ This category details datapacks that introduce new or modify existing crafting r
 
 **(For a comprehensive list of all custom recipes, please see the dedicated [Custom Recipes](link-to-your-custom-recipes-page) page.)**
 
-### World Generation
-
-* **[Worldgen Pack Name 1](link-to-worldgen-pack-1-page):** Describe the changes to world generation.
-* **[Worldgen Pack Name 2](link-to-worldgen-pack-2-page):** Focus on new biomes or structures.
-* **[Worldgen Pack Name 3](link-to-worldgen-pack-3-page):** ... and other world generation packs.
-
 ---
 
 *Last Updated: [4/22/25]*
