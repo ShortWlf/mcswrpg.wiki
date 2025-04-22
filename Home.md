@@ -10,9 +10,12 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 **Explore Core Features:**
 
-* **[SWRPG Commands](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands):** This section details all custom commands implemented within the ShortWlfs RPG Framework, providing syntax, usage examples, and permission requirements. This includes commands from mods like `Swrpgccommands` (e.g., `/greet`, `/swrrefresh`)[cite: 147, 148, 149, 150], and `SWRPGClaimMod` (e.g., `/claimarea`, `/setclaimname`)[cite: 77, 25].
+* **[SWRPG Commands](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands):** This section details all custom commands implemented within the ShortWlfs RPG Framework, providing syntax, usage examples, and permission requirements.
+   
 * **[SWRPG Datapacks](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Datapacks):** This section outlines the unique datapacks that modify and expand the base Minecraft experience on the server, introducing new mechanics, challenges, and content.
+   
 * **[SWRPG Mods](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Mods):** This section provides information on the custom client-side modifications that enhance gameplay, including features and installation instructions.
+   
 * **[Custom Recipes](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Datapacks#custom-crafting-recipes):** Found within the Datapacks section, this area specifically documents the unique crafting recipes added to the server, deviating from standard Minecraft recipes.
 
 ---
@@ -21,7 +24,7 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 **Learn about the server's core elements:**
 
-This section provides a general overview of the server's key elements. It includes guides and information on basic gameplay to get new players started, details on the server's character class and skill systems (including skills like agility, woodcutting, farming, etc.)[cite: 28], the immersive storyline and quests that provide a rich narrative experience, documentation of unique custom items and equipment that enhance player capabilities, information about the server's world generation and exploration, a comprehensive explanation of the server's rules and guidelines to ensure a positive community environment, and a frequently asked questions section to address common player inquiries.
+This is a open community server, with Custom mods / recipes / commands and RPG elements, to better the overall minecraft experience, and quality of life experiences of minecraft, adding replay ability, and other things for a community server.
 
 ---
 
@@ -53,10 +56,3 @@ This section provides a general overview of the server's key elements. It includ
 ---
 
 * Last Updated: \[Date]
-
-I've specifically:
-
-* Included examples of commands from the files in the "SWRPG Commands" description[cite: 147, 77, 25].
-* Mentioned the skill examples (agility, woodcutting, etc.) from the files in the "Comprehensive Overview"[cite: 28].
-
-I hope this is exactly what you were looking for. I am still learning and appreciate your patience.
