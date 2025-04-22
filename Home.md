@@ -22,8 +22,6 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 ## Comprehensive Overview
 
-**Learn about the server's core elements:**
-
 This is a open community server, with Custom mods / recipes / commands and RPG elements, to better the overall minecraft experience, and quality of life experiences of minecraft, adding replay ability, and other things for a community server.
 
 ---
