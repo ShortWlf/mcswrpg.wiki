@@ -36,14 +36,6 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 ---
 
-## Contributing
-
-**Wiki Collaboration:**
-
-* Information on how community members can contribute to the improvement and expansion of this Wiki.
-
----
-
 ## Connect with Us
 
 **Community and Support Platforms:**
@@ -53,4 +45,4 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 ---
 
-* Last Updated: \[Date]
+* Last Updated: \[4/22/25]
