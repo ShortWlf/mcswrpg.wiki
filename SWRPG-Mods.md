@@ -2,17 +2,6 @@ This page provides an overview of the custom mods that are integral to the Minec
 
 ---
 
-## Mod Categories
-
-To help you navigate our custom mods, we've organized them into the following categories:
-
-* **Core Mechanics:** Mods that fundamentally alter or add new gameplay systems.
-* **Content Expansion:** Mods that introduce new items, blocks, entities, and dimensions.
-* **Utility & Quality of Life:** Mods that enhance the player experience with helpful tools and features.
-* **Visual & Aesthetic:** Mods that change the look and feel of the game.
-
----
-
 ## Individual Mods
 
 **(Click on a mod name for detailed information)**
