@@ -38,7 +38,7 @@ To help you find the commands you're looking for, we've organized them into the 
 |   `/editclaim`         |   Toggles "edit mode" for the player's claim. When edit mode is on, anyone can build/break in the claim. When off, only the owner can.                                           |
 |   `/swclaimuse`        |   Toggles permission for other players to use interactive blocks (chests, doors, etc.) within the claim.                                                                         |
 |   `/extendclaim <extension>` |   Extends the player's claim.                                                                                                                                                  |
-|   `/tpc` |   Teleported you to  your owned claim.                                                                                                                                               |
+|   `/tpc` |   Teleports you to  your owned claim.                                                                                                                                               |
 
 ###   Admin & Staff (Informational)
 
