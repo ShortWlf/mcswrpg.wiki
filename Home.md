@@ -30,10 +30,10 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 **Server Change Log:**
 
-* \[4/21/25] - Land Claim Mod - added /tpc command to teleport to your owned claim.: ...
-* \[4/21/25] - Added a death grave system, when you die there will be a grave where you died, right click to reclaim.: ...
-* \[4/21/25] - Replaced phantoms with bat brains, so we dont have to deal with annoying phantoms, and the brains can be obtained from bats.: ...
-* \[4/21/25] - Temp removed Creeper block damage, invert it removed its damage entirely, will seek fix to make damage happen to players but not blocs.: ...
+* \[4/21/25] - Land Claim Mod - added /tpc command to teleport to your owned claim.: 
+* \[4/21/25] - Added a death grave system, when you die there will be a grave where you died, right click to reclaim.: 
+* \[4/21/25] - Replaced phantoms with bat brains, so we dont have to deal with annoying phantoms, and the brains can be obtained from bats.: 
+* \[4/21/25] - Temp removed Creeper block damage, invert it removed its damage entirely, will seek fix to make damage happen to players but not blocks.: 
 ---
 
 ## Connect with Us
