@@ -61,7 +61,8 @@ To help you find the commands you're looking for, we've organized them into the 
 |   Command      |   Description                                                                
 |   :----------- | :--------------------------------------------------------------------------- |
 |   `/trigger tpa add <num>` |   Requests a teleport to that player use the number showen in tab or playerlist.
-
+|   `/trigger tpa tpaccept` |   Accepts the teleport request.
+|   `/trigger tpa tpdeny` |   Denies the teleport request.
 ---
 
 **Note:** Commands related to the RPG Mechanics are limited to `/swrpgstats` in the provided text. If you have more RPG-related commands, please provide them, and I will add them to the list.
