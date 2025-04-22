@@ -11,7 +11,7 @@
 * **[SWRPG Commands](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands):** Learn about all the custom commands available.
 * **[SWRPG Datapacks](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Datapacks):** Discover the server's unique datapack features.
 * **[SWRPG Mods](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Mods):** Find information on the custom client-side modifications.
-* **[Custom Recipes](link-to-your-custom-recipes-page):** Explore the unique crafting recipes.
+* **[Custom Recipes](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Datapacks#custom-crafting-recipes):** Explore the unique crafting recipes.
 
 ---
 
