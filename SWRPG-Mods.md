@@ -10,7 +10,7 @@ This page provides an overview of the custom mods that are integral to the Minec
 * **[SWRPGLOOTTEXT](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Loot-Text-Mod):** Names of dropped items based on their rarity.
 * **[SWRPGCOMMANDS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands-Mod):** Enhances server administration
 * **[SWRPGLEVELS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-LEVELS-Mod):** Enhances server administration
-* **[SWRPGTREES](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-TREE-CHOPPER):** Enhances server administration
+* **[SWRPGCLAIMS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-TREE-CHOPPER):**allowing players to protect their builds and areas.
 
 ---
 
