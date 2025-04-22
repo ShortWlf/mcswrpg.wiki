@@ -1,4 +1,4 @@
-**### # Coming SOON **
+### Coming SOON
 
 # Datapacks
 
