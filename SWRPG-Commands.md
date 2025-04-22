@@ -87,4 +87,4 @@ If you have any questions about the custom commands, please don't hesitate to as
 
 ---
 
-* Last Updated: \[Date]
+* Last Updated: \[4/22/25]
