@@ -1,4 +1,4 @@
-# Datapacks " COMING SOON "
+# Datapacks " WORK IN PRE "
 
 This page provides an overview of the datapacks that enhance the Minecraft ShortWlfs RPG Framework experience. Datapacks allow us to introduce custom features, modify existing mechanics, and add unique content without requiring client-side mods.
 
@@ -35,9 +35,8 @@ To help you understand the different types of customizations, our datapacks are 
 
 This category details datapacks that introduce new or modify existing crafting recipes.
 
-* **[Recipe Pack Name 1](link-to-recipe-pack-1-page):** Briefly describe the types of recipes included.
-* **[Recipe Pack Name 2](link-to-recipe-pack-2-page):** Highlight any unique crafting mechanics.
-* **[Recipe Pack Name 3](link-to-recipe-pack-3-page):** ... and more recipe packs.
+* **[Custom Recipe Nametag](link-to-recipe-pack-1-page):** Craft a name tag!
+* **[Custom Recipe Saddle](link-to-recipe-pack-2-page):** Craft a Saddle!
 
 **(For a comprehensive list of all custom recipes, please see the dedicated [Custom Recipes](link-to-your-custom-recipes-page) page.)**
 
