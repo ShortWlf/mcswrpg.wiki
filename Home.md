@@ -8,6 +8,10 @@
 
 [SWRPG Commands](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands)
 
+[SWRPG Datapacks](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Datapacks)
+
+
+
 
 **Explore the core features of the ShortWlfs RPG Framework:**
 
