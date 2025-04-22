@@ -1,4 +1,4 @@
-[!](https://i.imgur.com/6FrOWbm.png)]()
+![](https://i.imgur.com/6FrOWbm.png)
 
 **Welcome to the official Wiki for the Minecraft ShortWlfs RPG Framework!** Here you'll find comprehensive information to help you navigate and enjoy our unique server experience. Whether you're a seasoned adventurer or a new arrival, this guide will provide you with the knowledge you need to thrive.
 
