@@ -30,19 +30,10 @@
 
 ---
 
-## Contributing
-
-**Want to help improve the Wiki?**
-
-We encourage community contributions! If you find any errors, outdated information, or have suggestions for new content, please refer to our [Contribution Guidelines](link-to-your-contribution-guidelines).
-
----
-
 ## Connect with Us
 
-* **Server Website:** [Link to your server website]
-* **Discord:** [Link to your Discord server]
-* **Forums:** [Link to your server forums (if applicable)]
+* **Server Website:** [Sludge Entertainment](https://sludge-ent.weebly.com/)
+* **Discord:** [Arcades Community Discord](https://discord.gg/sCTZSs56kn)
 
 ---
 
