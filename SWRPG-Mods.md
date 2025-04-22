@@ -11,8 +11,8 @@ This page provides an overview of the custom mods that are integral to the Minec
 * **[SWRPGCOMMANDS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands-Mod):** Enhances server administration.
 * **[SWRPGLEVELS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-LEVELS-Mod):** RPG Skills Leveling system.
 * **[SWRPGCLAIMS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-LAND-CLAIMS-Mod):** Allowing players to protect their builds and areas.
-* **[SWRPGTREES](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-TREE-CHOPPER-Mod):**  Instantly fell entire trees
-
+* **[SWRPGTREES](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-TREE-CHOPPER-Mod):**  Instantly fell entire trees.
+* **[SWRPGCCRAFTING](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Custom-Crafting-Mod):**  Adds custom recipes to minecraft.
 
 ---
 
