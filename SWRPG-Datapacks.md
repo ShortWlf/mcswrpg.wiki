@@ -10,7 +10,7 @@ This category details datapacks that introduce new or modify existing crafting r
 
 * **[Recipe Name Tag](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Custom-Crafting-Recipe:-Name-Tag#crafting-recipe-name-tag):** Craft a name tag!
 * **[Recipe Saddle](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Custom-Crafting-Recipe:-Saddle#crafting-recipe-saddle):** Craft a Saddle!
-* **[Recipe Saddle](https://github.com/ShortWlf/mcswrpg/wiki/Crafting-Recipe:-Lead):** Craft a Lead!
+* **[Recipe Lead](https://github.com/ShortWlf/mcswrpg/wiki/Crafting-Recipe:-Lead):** Craft a Lead!
 
 
 
@@ -18,4 +18,4 @@ This category details datapacks that introduce new or modify existing crafting r
 
 ---
 
-*Last Updated: [4/22/25]*
+*Last Updated: [4/24/25]*
