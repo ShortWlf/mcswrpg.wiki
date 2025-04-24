@@ -2,6 +2,8 @@
 
 This page provides an overview of the datapacks that enhance the Minecraft ShortWlfs RPG Framework experience. Datapacks allow us to introduce custom features, modify existing mechanics, and add unique content without requiring client-side mods.
 
+* **[Recipe Name Tag](https://github.com/ShortWlf/mcswrpg/wiki/Datapack:-Bigger-Stacks):** Increases stack size on all items limited by stacks.
+
 ---
 
 ### Custom Crafting Recipes
