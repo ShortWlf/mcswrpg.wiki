@@ -30,6 +30,9 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 **Server Change Log:**
 
+* \[4/24/25] - Added /coords command, as alternate to F3.: 
+* \[4/24/25] - Added a better lead recipe.: 
+
 * \[4/23/25] - Added new skill Smithing.: 
 * \[4/23/25] - Updated Cooking XP Varations and awarded xp stations for cooking.: 
 
