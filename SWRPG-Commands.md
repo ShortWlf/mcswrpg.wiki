@@ -60,6 +60,7 @@ To help you find the commands you're looking for, we've organized them into the 
 
 |   Command      |   Description                                                                
 |   :----------- | :--------------------------------------------------------------------------- |
+|   `/coords` |   shows your cords alternate command to F3.
 |   `/trigger tpa add <num>` |   Requests a teleport to that player use the number showen in tab or playerlist.
 |   `/trigger tpa tpaccept` |   Accepts the teleport request.
 |   `/trigger tpa tpdeny` |   Denies the teleport request.
@@ -94,4 +95,4 @@ If you have any questions about the custom commands, please don't hesitate to as
 
 ---
 
-* Last Updated: \[4/22/25]
+* Last Updated: \[4/24/25]
