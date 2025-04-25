@@ -4,7 +4,7 @@ This page provides an overview of the datapacks that enhance the Minecraft Short
 
 ### Custom Datapacks
 
-* **[Datapack: Bigger Stacks](https://github.com/ShortWlf/mcswrpg/wiki/Datapack:-Bigger-Stacks):** Increases stack size on all items limited by stacks.
+* **[Datapack: Bigger Stacks] Removed due to lag generation.
 
 ---
 
