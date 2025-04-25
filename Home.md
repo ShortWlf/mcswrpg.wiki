@@ -26,6 +26,9 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 This is a open community server, with Custom mods / recipes / commands and RPG elements, to better the overall minecraft experience, and quality of life experiences of minecraft, adding replay ability, and other things for a community server.
 
+* **[SWRPG Framework Sourcecode](https://github.com/ShortWlf/mcswrpg):** Source code, you can download the code and recompile using intelJ.
+* **[SWRPG Mods Download](https://github.com/ShortWlf/mcswrpg/releases/):** Our mods, you can download our pre-compiled mods here.
+
 ---
 
 ## Latest Updates
