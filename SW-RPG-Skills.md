@@ -73,7 +73,7 @@ Brewing Stand Activity: When you use a brewing stand, the mod monitors its outpu
 Collecting Potions: When you remove brewed potions (such as regular, splash, or lingering potions) from the brewing stand, the mod compares previous slot counts with the current counts.
 XP Award: The difference (i.e., the number of potions taken) is multiplied by a value defined in the alchemy configuration, awarding XP for each collected potion.
 
-### Leveling Up
+# Leveling Up
 Each skill uses a standard leveling formula that can be configured to be either linear (XP is divided by a base value) or expandable (using a quadratic formula based on the square root). When your XP for a particular skill exceeds the level threshold:
 
 ### Level-Up Notification: You receive a message in-game indicating the new level.
