@@ -29,6 +29,7 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 * **[SWRPG Framework Sourcecode](https://github.com/ShortWlf/mcswrpg):** Source code, you can download the code and recompile using intelJ.
 * **[SWRPG Mods Download](https://github.com/ShortWlf/mcswrpg/releases/):** Our mods, you can download our pre-compiled mods here.
 * **[ShortWlf - Modrinth](https://modrinth.com/user/ShortWlf):** We are also on Modrinth.
+* **[ShortWlf - Planet Minecraft](https://www.planetminecraft.com/member/shortwlf):** We are also on Planet Minecraft.
 
 
 ---
