@@ -55,4 +55,4 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 ---
 
-* Last Updated: \[4/22/25]
+* Last Updated: \[4/25/25]
