@@ -35,17 +35,9 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 * \[4/25/25] - Added a new skill Alchemy: 
 * \[4/25/25] - Changed stats command from /swrpgstats, to /stats: 
 
-* \[4/24/25] - Added /coords command, as alternate to F3.: 
-* \[4/24/25] - Added a better lead recipe.: 
+Previous updates
+* **[Previous Updates](https://github.com/ShortWlf/mcswrpg/wiki/Server-Change-Log:-Previous-Updates):** Previous server updates / Changelog
 
-* \[4/23/25] - Added new skill Smithing.: 
-* \[4/23/25] - Updated Cooking XP Varations and awarded xp stations for cooking.: 
-
-
-* \[4/21/25] - Land Claim Mod - added /tpc command to teleport to your owned claim.: 
-* \[4/21/25] - Added a death grave system, when you die there will be a grave where you died, right click to reclaim.: 
-* \[4/21/25] - Replaced phantoms with bat brains, so we dont have to deal with annoying phantoms, and the brains can be obtained from bats.: 
-* \[4/21/25] - Temp removed Creeper block damage, invert it removed its damage entirely, will seek fix to make damage happen to players but not blocks.: 
 ---
 
 ## Connect with Us
