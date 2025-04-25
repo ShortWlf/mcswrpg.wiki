@@ -18,6 +18,10 @@ This wiki serves as the definitive resource for navigating and engaging with the
    
 * **[Custom Recipes](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Datapacks#custom-crafting-recipes):** Found within the Datapacks section, this area specifically documents the unique crafting recipes added to the server, deviating from standard Minecraft recipes.
 
+* **[RPG Skills](https://github.com/ShortWlf/mcswrpg/wiki/SW-RPG-Skills):** RPG skills you can level by doing random things in the world.
+
+
+
 ---
 
 ## Comprehensive Overview
