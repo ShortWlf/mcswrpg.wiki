@@ -22,4 +22,4 @@ This category details datapacks that introduce new or modify existing crafting r
 
 ---
 
-*Last Updated: [4/24/25]*
+*Last Updated: [4/25/25]*
