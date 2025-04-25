@@ -73,6 +73,15 @@ Brewing Stand Activity: When you use a brewing stand, the mod monitors its outpu
 Collecting Potions: When you remove brewed potions (such as regular, splash, or lingering potions) from the brewing stand, the mod compares previous slot counts with the current counts.
 XP Award: The difference (i.e., the number of potions taken) is multiplied by a value defined in the alchemy configuration, awarding XP for each collected potion.
 
+# Enchanting
+What It Does: Enchanting measures your skill and creativity in imbuing items with magical properties, transforming ordinary gear into powerful tools or armor.
+
+### How to Level:
+
+Enchanting Table Activity: When you use an enchantment table, the mod monitors the item placed in the primary enchantment slot (typically slot 0).
+Applying Enchantments: As you enchant an item—or if its enchantments are upgraded or modified—the mod detects the change from an unenchanted state to an enchanted state (or any change in its enchantments).
+XP Award: Each time a valid enchantment change is detected, a fixed amount of enchanting XP is awarded, as defined in the enchanting configuration. This XP contributes toward increasing your enchanting level, unlocking new heights of magical prowess.
+
 # Leveling Up
 Each skill uses a standard leveling formula that can be configured to be either linear (XP is divided by a base value) or expandable (using a quadratic formula based on the square root). When your XP for a particular skill exceeds the level threshold:
 
