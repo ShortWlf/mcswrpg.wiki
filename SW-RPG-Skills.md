@@ -13,7 +13,7 @@ XP Calculation: The XP reward for each kill is configurable; specific mob types 
 
 ### Feedback: When sufficient XP has been accumulated to level up, you’ll receive auditory feedback via a level-up sound and a small vanilla XP boost, clearly marking your progress in combat.
 
-### Agility
+# Agility
 What It Does: Agility reflects your player’s ability to move quickly and dodge obstacles.
 
 ### How to Level:
