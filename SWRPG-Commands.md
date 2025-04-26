@@ -49,11 +49,11 @@ To help you find the commands you're looking for, we've organized them into the 
 |   `/refreshclaims`             |   Reloads the claim configuration from disk.                                                                                       |
 |   `/setclaimnameadmin <player> <newName>` |   Sets the claim name for another player.                                                                                             |
 |   `/removeclaimadmin <player>`   |   Removes the claim of another player.                                                                                             |
-|   `/ban-ip <player_name>`   |   adds a ban for the ip associated with that playername                                                                                       |
-|   `/ban-ip <IP_address>`   |   adds a ban for an ip address                                                                                        
+|   `/ban-ip <player_name>`   |   Adds a ban for the ip associated with that playername                                                                                       |
+|   `/ban-ip <IP_address>`   |   Adds a ban for an ip address   
 |
-|   `/pardon-ip <IP_address>`   |   Removes a ban from an ip address             
-|
+|   `/pardon-ip <IP_address>`   |   Removes the ban for an ip address
+|                                                                                                                                                                             
 
 ###   RPG Mechanics
 
