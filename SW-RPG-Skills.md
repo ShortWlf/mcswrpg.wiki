@@ -2,14 +2,14 @@
 
 Our mod gamifies common Minecraft activities by providing players with a variety of skills they can level up. Each skill awards XP when you perform specific actions, and once enough XP is gathered, you level up, receiving immediate feedback with a level-up sound and a boost of vanilla XP. The leveling formula can be configured to be linear or expandable, letting you fine-tune the progression curve.
 
-### Combat
+# Combat
 What It Does: Combat reflects your player’s prowess in battle—the more skilled you are at vanquishing hostile mobs, the higher your Combat level becomes. A higher Combat level means you not only get recognition for your kill count but may also unlock bonuses or improved damage handling as you progress.
 
-# How to Level:
+### How to Level:
 Mob Kills: Your Combat XP increases each time you eliminate a hostile mob (for example, zombies, creepers, skeletons, spiders, and witches).
 XP Calculation: The XP reward for each kill is configurable; specific mob types are defined in the mod’s configuration (combatMobs). If a mob type isn’t explicitly listed, a default XP value (combatVanillaXP) is awarded.
 
-# Detection: Your mod scans the area around you once every 20 ticks (approximately once per second) using a tick-based method inherited from the objectives mod. If a mob that was previously nearby is no longer detected—indicating it has been killed—you receive the respective combat XP.
+### Detection: Your mod scans the area around you once every 20 ticks (approximately once per second) using a tick-based method inherited from the objectives mod. If a mob that was previously nearby is no longer detected—indicating it has been killed—you receive the respective combat XP.
 
 # Feedback: When sufficient XP has been accumulated to level up, you’ll receive auditory feedback via a level-up sound and a small vanilla XP boost, clearly marking your progress in combat.
 
