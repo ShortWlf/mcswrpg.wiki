@@ -11,7 +11,7 @@ XP Calculation: The XP reward for each kill is configurable; specific mob types 
 
 ### Detection: Your mod scans the area around you once every 20 ticks (approximately once per second) using a tick-based method inherited from the objectives mod. If a mob that was previously nearby is no longer detected—indicating it has been killed—you receive the respective combat XP.
 
-# Feedback: When sufficient XP has been accumulated to level up, you’ll receive auditory feedback via a level-up sound and a small vanilla XP boost, clearly marking your progress in combat.
+### Feedback: When sufficient XP has been accumulated to level up, you’ll receive auditory feedback via a level-up sound and a small vanilla XP boost, clearly marking your progress in combat.
 
 ### Agility
 What It Does: Agility reflects your player’s ability to move quickly and dodge obstacles.
