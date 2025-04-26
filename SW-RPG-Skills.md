@@ -9,9 +9,11 @@ What It Does: Combat reflects your player’s prowess in battle—the more skill
 Mob Kills: Your Combat XP increases each time you eliminate a hostile mob (for example, zombies, creepers, skeletons, spiders, and witches).
 XP Calculation: The XP reward for each kill is configurable; specific mob types are defined in the mod’s configuration (combatMobs). If a mob type isn’t explicitly listed, a default XP value (combatVanillaXP) is awarded.
 
-### Detection: Your mod scans the area around you once every 20 ticks (approximately once per second) using a tick-based method inherited from the objectives mod. If a mob that was previously nearby is no longer detected—indicating it has been killed—you receive the respective combat XP.
+### Detection: 
+Your mod scans the area around you once every 20 ticks (approximately once per second) using a tick-based method inherited from the objectives mod. If a mob that was previously nearby is no longer detected—indicating it has been killed—you receive the respective combat XP.
 
-### Feedback: When sufficient XP has been accumulated to level up, you’ll receive auditory feedback via a level-up sound and a small vanilla XP boost, clearly marking your progress in combat.
+### Feedback: 
+When sufficient XP has been accumulated to level up, you’ll receive auditory feedback via a level-up sound and a small vanilla XP boost, clearly marking your progress in combat.
 
 # Agility
 What It Does: Agility reflects your player’s ability to move quickly and dodge obstacles.
