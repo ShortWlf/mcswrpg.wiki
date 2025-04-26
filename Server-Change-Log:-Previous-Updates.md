@@ -6,6 +6,12 @@
 
 **Server Change Log:**
 
+* \[4/25/25] - Removed Datapack Bigger Stacks due to a lag generation issue. - will replace with a mod.: 
+
+* \[4/25/25] - Added a new skill Enchanting: 
+* \[4/25/25] - Added a new skill Alchemy: 
+* \[4/25/25] - Changed stats command from /swrpgstats, to /stats: 
+
 * \[4/24/25] - Added /coords command, as alternate to F3.: 
 * \[4/24/25] - Added a better lead recipe.: 
 
