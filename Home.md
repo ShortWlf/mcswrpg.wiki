@@ -38,6 +38,8 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 **Server Change Log:**
 
+* \[4/26/25] - Added a new skill Combat: Gain xp from monster slaying.
+
 * \[4/25/25] - Removed Datapack Bigger Stacks due to a lag generation issue. - will replace with a mod.: 
 
 * \[4/25/25] - Added a new skill Enchanting: 
