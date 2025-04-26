@@ -53,7 +53,7 @@ To help you find the commands you're looking for, we've organized them into the 
 |   `/ban-ip <IP_address>`   |   adds a ban for an ip address                                                                                        
 |
 |   `/pardon-ip <IP_address>`   |   Removes a ban from an ip address             
-
+|
 
 ###   RPG Mechanics
 
