@@ -32,7 +32,9 @@ To help you find the commands you're looking for, we've organized them into the 
 
 |   Command             |   Description                                                                                                                                                              |
 |   :------------------ | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|   `/claimarea`         |   Claims a flat, square area centered on the player's position.                                                                                                                |
+|   `/claimarea`         |   Claims a flat, square area centered on the player's position.
+|
+|   `/refreshclaims`             |   Reloads the claim configuration from disk.                                                                                                                 |
 |   `/setclaimname <newName>` |   Sets a name for the player's claimed area.                                                                                                                                   |
 |   `/removeclaim`       |   Removes the player's claim.                                                                                                                                                  |
 |   `/editclaim`         |   Toggles "edit mode" for the player's claim. When edit mode is on, anyone can build/break in the claim. When off, only the owner can.                                           |
@@ -45,8 +47,7 @@ To help you find the commands you're looking for, we've organized them into the 
 |   Command                     |   Description (General Purpose)                                                                                                |
 |   :-------------------------- | :----------------------------------------------------------------------------------------------------------------------------- |
 |   `/addclaimplayer <player>`   |   Registers a player, allowing them to use the claim commands.                                                                   |
-|   `/setclaimsize <player> <size>` |   Sets the claim size for a specific player.                                                                                             |
-|   `/refreshclaims`             |   Reloads the claim configuration from disk.                                                                                       |
+|   `/setclaimsize <player> <size>` |   Sets the claim size for a specific player.                                                                                                                                                                                   |
 |   `/setclaimnameadmin <player> <newName>` |   Sets the claim name for another player.                                                                                             |
 |   `/removeclaimadmin <player>`   |   Removes the claim of another player.                                                                                             |
 |   `/ban-ip <player_name>`   |   Adds a ban for the ip associated with that playername                                                                                       |
