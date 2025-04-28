@@ -7,40 +7,40 @@
 ### SEOPCMDOVERIDE - Seopcmdoveride enhances Minecraft server security by restricting OP commands, enforcing Survival mode, and automatically revoking OP status from unauthorized players.
 [SEOPCMDOVERIDE](https://github.com/ShortWlf/mcswrpg/tree/main/seopcmdoveride-template-1.21.5)
 ---
-### SWADMINPW -
+### SWADMINPW - Swadminpw secures Minecraft servers by enforcing player authentication, managing allowlists, and preventing unauthorized access.
 [SWADMINPW](https://github.com/ShortWlf/mcswrpg/tree/main/swadminpw-template-1.21.5)
 ---
-### SWDNCYCLE -
+### SWDNCYCLE - Swdncycle allows precise control over the day-night cycle, enabling custom durations and automated transitions for a tailored gameplay experience.
 [SWDNCYCLE](https://github.com/ShortWlf/mcswrpg/tree/main/swdncycle-template-1.21.5)
 ---
-### SWLOOTTEXT -
+### SWLOOTTEXT - Swloottext improves Minecraft item visibility by dynamically applying rarity-based color-coded names to dropped items for better loot recognition.
 [SWLOOTTEXT](https://github.com/ShortWlf/mcswrpg/tree/main/swloottext-template-1.21.5)
 ---
-### SWPLMOBINFO -
+### SWPLMOBINFO - Swplmobinfo enhances mob visibility by displaying health, level, and aggression type in a dynamic, color-coded format while preserving player-applied custom names.
 [SWPLMOBINFO](https://github.com/ShortWlf/mcswrpg/tree/main/swplmobinfo-template-1.21.5)
 ---
-### SWRPGBACKUP -
+### SWRPGBACKUP - Swrpgbackup automates Minecraft world backups using an incremental system, ensuring scheduled and manual saves while optimizing storage usage.
 [SWRPGBACKUP](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgbackup-template-1.21.5)
 ---
-### SWRPGCCOMMANDS -
+### SWRPGCCOMMANDS - Swrpgccommands provides server administrators with a flexible framework for custom command creation, automation, and permission-based execution.
 [SWRPGCCOMMANDS](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgccommands-template-1.21.5)
 ---
-### SWRPGCCRAFTING -
+### SWRPGCCRAFTING - Swrpgccrafting automates the creation and synchronization of Minecraft datapacks, managing custom recipes, crafting advancements, and structured recipe presets.
 [SWRPGCCRAFTING](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgccrafting-template-1.21.5)
 ---
-### SWRPGCLAIM -
+### SWRPGCLAIM - SWRPGClaim allows players to claim and protect land while providing robust administrative tools for managing region security and ownership.
 [SWRPGCLAIM](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgclaim-template-1.21.5)
 ---
-### SWRPHLEVELS -
+### SWRPHLEVELS - Swrpglevels introduces a customizable RPG leveling system, tracking player progression across multiple skills and rewarding XP for various in-game actions.
 [SWRPHLEVELS](https://github.com/ShortWlf/mcswrpg/tree/main/swrpglevels-template-1.21.5)
 ---
-### SWRPGMOTD -
+### SWRPGMOTD - Swrpgmotd automates server welcome messages, dynamically displaying MOTDs with clickable links and configurable settings.
 [SWRPGMOTD](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgmotd-template-1.21.5)
 ---
-### SWRPGSERVAUTH -
+### SWRPGSERVAUTH - Swrpgservauth enhances Minecraft server security by enforcing username-based authentication, disconnecting unauthorized players, and providing admin commands for managing access.
 [SWRPGSERVAUTH](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgservauth-template-1.21.5)
 ---
-### SWRPGTREES -
+### SWRPGTREES - Swrpgtrees automates instant tree-felling, allowing players to chop entire trees in one action using a sneaking axe mechanic.
 [SWRPGTREES](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgtrees-template-1.21.5)
 ---
 
