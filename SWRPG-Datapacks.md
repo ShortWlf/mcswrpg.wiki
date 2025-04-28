@@ -2,11 +2,16 @@
 
 This page provides an overview of the datapacks that enhance the Minecraft ShortWlfs RPG Framework experience. Datapacks allow us to introduce custom features, modify existing mechanics, and add unique content without requiring client-side mods.
 
+### Make your own Datapacks 
 You too can make your own custom datapacks 
+
 [Custom Datapack Generator](https://misode.github.io)
 
 Datapack examples from Vanilla Tweaks
+
 [Vanilla Tweaks - Custom Datapacks](https://vanillatweaks.net/picker/crafting-tweaks/)
+
+---
 
 ### Custom Datapacks
 
