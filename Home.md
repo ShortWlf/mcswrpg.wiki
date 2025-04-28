@@ -22,6 +22,12 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 ---
 
+## Custom Fabric Server Setup Guide
+
+This is a gudide to setup your own Fabric Minecraft Server.
+
+[Fabric Server Setup Guide](https://github.com/ShortWlf/mcswrpg/wiki/Fabric-Custom-Server-Setup)
+
 ## Comprehensive Overview
 
 This is a open community server, with Custom mods / recipes / commands and RPG elements, to better the overall minecraft experience, and quality of life experiences of minecraft, adding replay ability, and other things for a community server.
