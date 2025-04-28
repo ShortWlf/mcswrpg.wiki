@@ -84,42 +84,47 @@ Clicking on a command name in the lists above will take you to a dedicated page 
 * **Notes:** Any important details, limitations, or related commands.
 
 ---
-## Common Minecraft Console Commands
-## General Help & Information
 
-/help or /? Displays a list of available commands (or help for a specific command).
-/seed Shows the current world seed.
-/gamerule <rule> <value> Sets various game rules, like disabling mob griefing.
+## Common Minecraft Console Commands
+
+* /help or /? Displays a list of available commands (or help for a specific command).
+* /seed Shows the current world seed.
+* /gamerule <rule> <value> Sets various game rules, like disabling mob griefing.
 
 ## Player Management
-/gamemode <mode> [player] Changes the game mode for a player (e.g., survival, creative, adventure, spectator).
-/tp [target] <destination> or /teleport Teleports a player to a specified location or another player.
-/kick <player> [reason] Removes a player from the server.
-/ban <player> Bans a player from the server.
-/pardon <player> Unbans a player.
-/say <message> Broadcasts a message to all players.
+
+* /gamemode <mode> [player] Changes the game mode for a player (e.g., survival, creative, adventure, spectator).
+* /tp [target] <destination> or /teleport Teleports a player to a specified location or another player.
+* /kick <player> [reason] Removes a player from the server.
+* /ban <player> Bans a player from the server.
+* /pardon <player> Unbans a player.
+* /say <message> Broadcasts a message to all players.
 
 ## Item and World Manipulation
-/give <player> <item> [amount] [data] Gives an item to a player. Example: /give Brian minecraft:bee_spawn_egg 1
-/summon <entityType> [x] [y] [z] Spawns an entity at the specified coordinates.
-/clear [player] [item] Clears items from a player's inventory.
-/effect <player> <effect> [seconds] [amplifier] Applies a status effect to a player.
+
+* /give <player> <item> [amount] [data] Gives an item to a player. Example: /give Brian minecraft:bee_spawn_egg 1
+* /summon <entityType> [x] [y] [z] Spawns an entity at the specified coordinates.
+* /clear [player] [item] Clears items from a player's inventory.
+* /effect <player> <effect> [seconds] [amplifier] Applies a status effect to a player.
 
 ## World Control & Saving
-/time set <value> Sets the world time (for example, to day or night).
-/time add <value> Advances the world time by a given number of ticks.
-/weather <type> [duration] Sets or clears the current weather (e.g., clear, rain, thunder).
-/save-all Forces the server to save the world and player data to disk.
-/setworldspawn [x] [y] [z] Sets the world spawn point to the specified location.
+
+* /time set <value> Sets the world time (for example, to day or night).
+* /time add <value> Advances the world time by a given number of ticks.
+* /weather <type> [duration] Sets or clears the current weather (e.g., clear, rain, thunder).
+* /save-all Forces the server to save the world and player data to disk.
+* /setworldspawn [x] [y] [z] Sets the world spawn point to the specified location.
 
 ## Advanced and Utility Commands
-/scoreboard Manages and displays scoreboards.
-/data Inspects and modifies NBT data for entities and blocks.
-/xp or /experience Gives experience points to a player.
-/title Displays large onscreen messages.
-/worldborder Controls the world border settings.
-/locate <structure> Finds the nearest instance of the specified structure.
-/spreadplayers Randomly teleports entities within a defined area.
+
+* /scoreboard Manages and displays scoreboards.
+* /data Inspects and modifies NBT data for entities and blocks.
+* /xp or /experience Gives experience points to a player.
+* /title Displays large onscreen messages.
+* /worldborder Controls the world border settings.
+* /locate <structure> Finds the nearest instance of the specified structure.
+* /spreadplayers Randomly teleports entities within a defined area.
+
 ---
 
 ##   Important Reminders
