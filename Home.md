@@ -22,7 +22,7 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 ---
 
-### Custom Fabric Server Setup Guide
+### Custom Fabric Server Setup / Modding Guide
 This is a gudide to setup your own Fabric Minecraft Server.
 [Fabric Server Setup Guide](https://github.com/ShortWlf/mcswrpg/wiki/Fabric-Custom-Server-Setup)
 
