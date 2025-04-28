@@ -17,3 +17,9 @@ Exposing functionality that is useful but difficult to access for many mods such
 Adding events, hooks and APIs to improve interoperability between mods.
 Essential features such as registry synchronization and adding information to crash reports.
 An advanced rendering API designed for compatibility with optimization mods and graphics overhaul mods.
+
+#Template Starter Mod
+
+[Fabric Mod Generator]( https://fabricmc.net/develop/template/)
+
+Use this tool to generate a customised template mod project, this is similar to the pre-configured [fabric-example-mod](https://github.com/FabricMC/fabric-example-mod).
