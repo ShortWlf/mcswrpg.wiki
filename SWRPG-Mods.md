@@ -2,27 +2,7 @@ This page provides an overview of the custom mods that are integral to the Minec
 
 ---
 
-## SWRPG Custom Mods
-
-**(Click on a mod name for detailed information)**
-
-* **[SWRPGINFO](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-INFO-Mod):** Displaying dynamic information above living entities (mobs and players).
-
-* **[SWRPGLOOTTEXT](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Loot-Text-Mod):** Names of dropped items based on their rarity.
-
-* **[SWRPGCOMMANDS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Commands-Mod):** Enhances server administration.
-
-* **[SWRPGLEVELS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-LEVELS-Mod):** RPG Skills Leveling system.
-
-* **[SWRPGCLAIMS](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-LAND-CLAIMS-Mod):** Allowing players to protect their builds and areas.
-
-* **[SWRPGTREES](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-TREE-CHOPPER-Mod):**  Instantly fell entire trees.
-
-* **[SWRPGCCRAFTING](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Custom-Crafting-Mod):**  Adds custom recipes to minecraft.
-
----
-
-## Full list of SWRPG mods in development
+## Full list of Custom SWRPG mods in development
 ---
 [SEOPCMDOVERIDE](https://github.com/ShortWlf/mcswrpg/tree/main/seopcmdoveride-template-1.21.5)
 ---
