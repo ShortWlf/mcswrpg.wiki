@@ -1,5 +1,6 @@
-[Fabric Server JAR](https://fabricmc.net/use/server/)
+# Fabric Custom Server Setup
 
+[Fabric Server JAR](https://fabricmc.net/use/server/)
 Download the executable jar.
 
 The executable jar is a small launcher that will start the Fabric enabled Minecraft server using the versions specified above. There is no need to use an installer when using this method.
