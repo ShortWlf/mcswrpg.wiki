@@ -4,7 +4,7 @@
 
 ## Full list of Custom SWRPG mods in development
 ---
-### SEOPCMDOVERIDE -
+### SEOPCMDOVERIDE - Seopcmdoveride enhances Minecraft server security by restricting OP commands, enforcing Survival mode, and automatically revoking OP status from unauthorized players.
 [SEOPCMDOVERIDE](https://github.com/ShortWlf/mcswrpg/tree/main/seopcmdoveride-template-1.21.5)
 ---
 ### SWADMINPW -
