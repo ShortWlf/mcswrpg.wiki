@@ -27,7 +27,7 @@ An advanced rendering API designed for compatibility with optimization mods and 
 Use this tool to generate a customised template mod project, this is similar to the pre-configured [fabric-example-mod](https://github.com/FabricMC/fabric-example-mod).
 
 ### Custom Datapacks
-
+Datapacks can be used with mods to change or make things easier, a helper as it were.
 [Custom Datapacks](https://github.com/ShortWlf/mcswrpg/wiki/SWRPG-Datapacks#make-your-own-datapacks)
 
 ### IntelliJ IDEA Community Edition
