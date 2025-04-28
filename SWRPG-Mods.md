@@ -4,43 +4,43 @@ This page provides an overview of the custom mods that are integral to the Minec
 
 ## Full list of Custom SWRPG mods in development
 ---
-# SEOPCMDOVERIDE -
+### SEOPCMDOVERIDE -
 [SEOPCMDOVERIDE](https://github.com/ShortWlf/mcswrpg/tree/main/seopcmdoveride-template-1.21.5)
 ---
-# SWADMINPW -
+### SWADMINPW -
 [SWADMINPW](https://github.com/ShortWlf/mcswrpg/tree/main/swadminpw-template-1.21.5)
 ---
-# SWDNCYCLE -
+### SWDNCYCLE -
 [SWDNCYCLE](https://github.com/ShortWlf/mcswrpg/tree/main/swdncycle-template-1.21.5)
 ---
-# SWLOOTTEXT -
+### SWLOOTTEXT -
 [SWLOOTTEXT](https://github.com/ShortWlf/mcswrpg/tree/main/swloottext-template-1.21.5)
 ---
-# SWPLMOBINFO -
+### SWPLMOBINFO -
 [SWPLMOBINFO](https://github.com/ShortWlf/mcswrpg/tree/main/swplmobinfo-template-1.21.5)
 ---
-# SWRPGBACKUP -
+### SWRPGBACKUP -
 [SWRPGBACKUP](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgbackup-template-1.21.5)
 ---
-# SWRPGCCOMMANDS -
+### SWRPGCCOMMANDS -
 [SWRPGCCOMMANDS](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgccommands-template-1.21.5)
 ---
-# SWRPGCCRAFTING -
+### SWRPGCCRAFTING -
 [SWRPGCCRAFTING](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgccrafting-template-1.21.5)
 ---
-# SWRPGCLAIM -
+### SWRPGCLAIM -
 [SWRPGCLAIM](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgclaim-template-1.21.5)
 ---
-# SWRPHLEVELS -
+### SWRPHLEVELS -
 [SWRPHLEVELS](https://github.com/ShortWlf/mcswrpg/tree/main/swrpglevels-template-1.21.5)
 ---
-# SWRPGMOTD -
+### SWRPGMOTD -
 [SWRPGMOTD](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgmotd-template-1.21.5)
 ---
-# SWRPGSERVAUTH -
+### SWRPGSERVAUTH -
 [SWRPGSERVAUTH](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgservauth-template-1.21.5)
 ---
-# SWRPGTREES -
+### SWRPGTREES -
 [SWRPGTREES](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgtrees-template-1.21.5)
 ---
 
