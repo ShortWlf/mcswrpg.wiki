@@ -6,6 +6,8 @@ Download the executable jar.
 
 The executable jar is a small launcher that will start the Fabric enabled Minecraft server using the versions specified above. There is no need to use an installer when using this method.
 
+### Fabric Mod API
+
 [Fabric API](https://modrinth.com/mod/fabric-api)
 
 install the API in your mods folder, after launching the server and agreeing to the EULA.
