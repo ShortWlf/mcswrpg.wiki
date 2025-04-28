@@ -6,8 +6,12 @@
 
 **Server Change Log:**
 
-* \[4/25/25] - Removed Datapack Bigger Stacks due to a lag generation issue. - will replace with a mod.: 
 
+* \[4/26/25] - Added other log types to Tree Chopping.
+* \[4/26/25] - Fixed combat xp from global to area.
+* \[4/26/25] - Added a new skill Combat: Gain xp from monster slaying.
+
+* \[4/25/25] - Removed Datapack Bigger Stacks due to a lag generation issue. - will replace with a mod.: 
 * \[4/25/25] - Added a new skill Enchanting: 
 * \[4/25/25] - Added a new skill Alchemy: 
 * \[4/25/25] - Changed stats command from /swrpgstats, to /stats: 
