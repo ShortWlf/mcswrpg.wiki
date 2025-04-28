@@ -38,6 +38,7 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 **Server Change Log:**
 
+* \[4/26/25] - Updated mobinfo name / hp counter works correctly, nametags fixed.
 * \[4/26/25] - Added other log types to Tree Chopping.
 * \[4/26/25] - Fixed combat xp from global to area.
 * \[4/26/25] - Added a new skill Combat: Gain xp from monster slaying.
