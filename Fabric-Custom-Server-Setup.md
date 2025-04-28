@@ -25,3 +25,10 @@ An advanced rendering API designed for compatibility with optimization mods and 
 [Fabric Mod Generator]( https://fabricmc.net/develop/template/)
 
 Use this tool to generate a customised template mod project, this is similar to the pre-configured [fabric-example-mod](https://github.com/FabricMC/fabric-example-mod).
+
+### IntelliJ IDEA Community Edition
+
+I would use this for a java compiler, honestly one of the better to working
+for minecraft modding. use whatever  you like, its just my recommendation.
+
+[IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download/download-thanks.html?platform=windows&code=IIC)
