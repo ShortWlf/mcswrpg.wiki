@@ -22,6 +22,10 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 ---
 
+* **[SWRPG Discussions](https://github.com/ShortWlf/mcswrpg/discussions):** Discussions, we can colab here with ideas, and comments about mods.
+
+---
+
 ### Custom Fabric Server Setup / Modding Guide
 This is a guide to setup your own Fabric Minecraft Server.
 [Fabric Server Setup Guide](https://github.com/ShortWlf/mcswrpg/wiki/Fabric-Custom-Server-Setup)
