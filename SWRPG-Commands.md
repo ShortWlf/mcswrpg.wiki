@@ -52,6 +52,7 @@ To help you find the commands you're looking for, we've organized them into the 
 |   `/ban-ip <player_name>`   |   Adds a ban for the ip associated with that playername                                                                                       |
 |   `/ban-ip <IP_address>`   |   Adds a ban for an ip address                                                                                                       |
 |   `/pardon-ip <IP_address>`   |   Removes the ban for an ip address                                                                                              |
+|   `/addUser <username>`   |   Adds that user to the whitelist                                                                                                    |
 |                                                                                                                                                                   |                                                                             
 
 ###   RPG Mechanics
