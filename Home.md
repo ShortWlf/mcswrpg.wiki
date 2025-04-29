@@ -22,7 +22,10 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 ---
 
-* **[SWRPG Discussions](https://github.com/ShortWlf/mcswrpg/discussions):** Discussions, we can colab here with ideas, and comments about mods.
+## Discussions
+
+* **[SWRPG Discussions](https://github.com/ShortWlf/mcswrpg/discussions):** 
+Discussions, we can colab here with ideas, and comments about mods.
 
 ---
 
