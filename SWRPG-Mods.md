@@ -7,7 +7,7 @@
 ### SEOPCMDOVERIDE - Seopcmdoveride enhances Minecraft server security by restricting OP commands, enforcing Survival mode, and automatically revoking OP status from unauthorized players.
 [SEOPCMDOVERIDE](https://github.com/ShortWlf/mcswrpg/tree/main/seopcmdoveride-template-1.21.5)
 ---
-### SWADMINPW - Swadminpw secures Minecraft servers by enforcing player authentication, managing allowlists, and preventing unauthorized access.
+### SWADMINPW - Swadminpw secures Minecraft servers by enforcing player authentication, managing allowlists, and preventing unauthorized access. - [Discarded no need to use]
 [SWADMINPW](https://github.com/ShortWlf/mcswrpg/tree/main/swadminpw-template-1.21.5)
 ---
 ### SWDNCYCLE - Swdncycle allows precise control over the day-night cycle, enabling custom durations and automated transitions for a tailored gameplay experience.
@@ -37,7 +37,7 @@
 ### SWRPGMOTD - Swrpgmotd automates server welcome messages, dynamically displaying MOTDs with clickable links and configurable settings.
 [SWRPGMOTD](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgmotd-template-1.21.5)
 ---
-### SWRPGSERVAUTH - Swrpgservauth enhances Minecraft server security by enforcing username-based authentication, disconnecting unauthorized players, and providing admin commands for managing access.
+### SWRPGSERVAUTH - Swrpgservauth enhances Minecraft server security by enforcing username-based authentication, disconnecting unauthorized players, and providing admin commands for managing access, also includes optional IP verification.
 [SWRPGSERVAUTH](https://github.com/ShortWlf/mcswrpg/tree/main/swrpgservauth-template-1.21.5)
 ---
 ### SWRPGTREES - Swrpgtrees automates instant tree-felling, allowing players to chop entire trees in one action using a sneaking axe mechanic.
