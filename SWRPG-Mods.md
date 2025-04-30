@@ -7,7 +7,7 @@
 ### SEOPCMDOVERIDE - Seopcmdoveride enhances Minecraft server security by restricting OP commands, enforcing Survival mode, and automatically revoking OP status from unauthorized players.
 [SEOPCMDOVERIDE](https://github.com/ShortWlf/mcswrpg/tree/main/seopcmdoveride-template-1.21.5)
 ---
-### SWADMINPW - Swadminpw secures Minecraft servers by enforcing player authentication, managing allowlists, and preventing unauthorized access. - [Discarded no need to use]
+### SWADMINPW - Swadminpw secures Minecraft servers by enforcing player authentication, managing allowlists, and preventing unauthorized access - no longer used on our community server instead we only use "SWRPPGAUTH".
 [SWADMINPW](https://github.com/ShortWlf/mcswrpg/tree/main/swadminpw-template-1.21.5)
 ---
 ### SWDNCYCLE - Swdncycle allows precise control over the day-night cycle, enabling custom durations and automated transitions for a tailored gameplay experience.
