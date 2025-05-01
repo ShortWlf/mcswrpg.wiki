@@ -54,9 +54,6 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 * \[4/30/25] - Removed graves, temporary due to a bug where the grave was not visible to bedrock.
 * \[4/30/25] - Updated swrpgauth, added ip verification, and instant update to whitelist.
 
-* \[4/27/25] - Updated mobinfo name / hp counter works correctly, nametags fixed.
-* \[4/27/25] - Updated claims mod, made /refreshclaims a global command for claim updates and future updates.
-
 Previous updates
 * **[Previous Updates](https://github.com/ShortWlf/mcswrpg/wiki/Server-Change-Log:-Previous-Updates):** - Previous server updates / Changelog
 
