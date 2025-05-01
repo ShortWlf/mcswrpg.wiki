@@ -6,6 +6,8 @@
 
 **Server Change Log:**
 
+[4/27/25] - Updated mobinfo name / hp counter works correctly, nametags fixed.
+[4/27/25] - Updated claims mod, made /refreshclaims a global command for claim updates and future updates.
 
 * \[4/26/25] - Added other log types to Tree Chopping.
 * \[4/26/25] - Fixed combat xp from global to area.
