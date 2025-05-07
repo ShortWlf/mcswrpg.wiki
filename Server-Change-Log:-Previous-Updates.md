@@ -6,8 +6,13 @@
 
 **Server Change Log:**
 
-[4/27/25] - Updated mobinfo name / hp counter works correctly, nametags fixed.
-[4/27/25] - Updated claims mod, made /refreshclaims a global command for claim updates and future updates.
+* \[5/1/25] - Fixed inconsistency of claims config file, / command privileges.
+
+* \[4/30/25] - Removed graves, temporary due to a bug where the grave was not visible to bedrock.
+* \[4/30/25] - Updated swrpgauth, added ip verification, and instant update to whitelist.
+
+* [4/27/25] - Updated mobinfo name / hp counter works correctly, nametags fixed.
+* [4/27/25] - Updated claims mod, made /refreshclaims a global command for claim updates and future updates.
 
 * \[4/26/25] - Added other log types to Tree Chopping.
 * \[4/26/25] - Fixed combat xp from global to area.
