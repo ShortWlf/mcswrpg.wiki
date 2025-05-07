@@ -24,6 +24,9 @@ This wiki serves as the definitive resource for navigating and engaging with the
 
 ## Discussions
 
+* **[SWRPG Discussions: "Slik touch mod" Upcoming!](https://github.com/ShortWlf/mcswrpg/discussions/3#discussioncomment-13063927):** 
+Discussions, upcomingg Silk touch mod, post your ideas too - in Discussions!.
+
 * **[SWRPG Discussions](https://github.com/ShortWlf/mcswrpg/discussions):** 
 Discussions, we can colab here with ideas, and comments about mods.
 
