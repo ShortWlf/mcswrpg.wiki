@@ -51,10 +51,7 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 **Server Change Log:**
 
-* \[5/1/25] - Fixed inconsistency of claims config file, / command privileges.
-
-* \[4/30/25] - Removed graves, temporary due to a bug where the grave was not visible to bedrock.
-* \[4/30/25] - Updated swrpgauth, added ip verification, and instant update to whitelist.
+* \[5/7/25] - Geyser updated Geyser-Fabric-2.7.1-b824
 
 Previous updates
 * **[Previous Updates](https://github.com/ShortWlf/mcswrpg/wiki/Server-Change-Log:-Previous-Updates):** - Previous server updates / Changelog
