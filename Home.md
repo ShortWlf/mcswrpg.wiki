@@ -54,7 +54,7 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 **Server Change Log:**
 
-* \[5/7/25] - Geyser updated Geyser-Fabric-2.7.1-b824
+* \[5/19/25] - Server world rolled back to the 13th, due to server security breach. 
 
 Previous updates
 * **[Previous Updates](https://github.com/ShortWlf/mcswrpg/wiki/Server-Change-Log:-Previous-Updates):** - Previous server updates / Changelog
@@ -70,4 +70,4 @@ Previous updates
 
 ---
 
-* Last Updated: \[5/7/25]
+* Last Updated: \[5/19/25]
