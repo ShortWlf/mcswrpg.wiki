@@ -6,6 +6,8 @@
 
 **Server Change Log:**
 
+* \[5/7/25] - Geyser updated Geyser-Fabric-2.7.1-b824
+
 * \[5/1/25] - Fixed inconsistency of claims config file, / command privileges.
 
 * \[4/30/25] - Removed graves, temporary due to a bug where the grave was not visible to bedrock.
