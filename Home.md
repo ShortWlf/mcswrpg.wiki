@@ -54,6 +54,8 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 **Server Change Log:**
 
+* \[5/19/25] - Updated SWRPGAUTH Mod, Fixed a bug / Fixed config typos / Added Stricter Security Options. 
+
 * \[5/19/25] - Server world rolled back to the 13th, due to server security breach. 
 
 Previous updates
