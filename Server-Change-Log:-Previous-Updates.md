@@ -6,6 +6,10 @@
 
 **Server Change Log:**
 
+* \[5/19/25] - SWRPGAUTH Mod Update: Resolved a critical bug, corrected configuration typographical errors, and implemented stricter security measures.
+
+* \[5/19/25] - Server world rolled back to the 13th, due to server security breach. 
+
 * \[5/7/25] - Geyser updated Geyser-Fabric-2.7.1-b824
 
 * \[5/1/25] - Fixed inconsistency of claims config file, / command privileges.
