@@ -56,7 +56,10 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 * \[6/17/25] - Updated minecraft server version 1.21.6.
 * \[6/17/25] - Updated fabric framework 1.21.6.
-* \[6/17/25] - Updateing our mods / framework inprocess.
+* \[6/17/25] - SWRPG Claims inactive due to change of framework, fix in process.
+* \[6/17/25] - SWRPG Backups inactive due to change of framework, fix in process.
+* \[6/17/25] - SWRPG Levels inactive due to change of framework, fix in process.
+* \[6/17/25] - Geyser for bedrock connection not updated awaiting for Geyser devs to update.
 
 Previous updates
 * **[Previous Updates](https://github.com/ShortWlf/mcswrpg/wiki/Server-Change-Log:-Previous-Updates):** - Previous server updates / Changelog
