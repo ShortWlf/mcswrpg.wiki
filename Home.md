@@ -54,7 +54,9 @@ This is a open community server, with Custom mods / recipes / commands and RPG e
 
 **Server Change Log:**
 
-* \[6/17/25] - 
+* \[6/17/25] - Updated minecraft server version 1.21.6.
+* \[6/17/25] - Updated fabric framework 1.21.6.
+* \[6/17/25] - Updateing our mods / framework inprocess.
 
 Previous updates
 * **[Previous Updates](https://github.com/ShortWlf/mcswrpg/wiki/Server-Change-Log:-Previous-Updates):** - Previous server updates / Changelog
